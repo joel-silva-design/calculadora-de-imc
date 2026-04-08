@@ -1,0 +1,38 @@
+.calculadora-imc{
+    max-width: 400px;
+    margin: 2rem auto;
+    padding: 2rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.campo{
+    margin-bottom: 1rem;
+}
+
+.campo label{
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.campo input{
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.resultado{
+    margin-top: 2rem;
+    padding: 1rem;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.resultado.abaixo{ background-color: #f8d7da; color: #721c1c;}
+.resultado.normal{ background-color: #d4edda; color: #155724;}
+.resultado.sobrepeso{ background-color: #fff3cd; color: #856404;}
+.resultado.obesidade{ background-color: #f8d7da; color: #721c24;}
+
+.oculto{ display: none;}
