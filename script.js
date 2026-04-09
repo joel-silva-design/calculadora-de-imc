@@ -4,6 +4,8 @@ let botaoCalcular = document.getElementById("calcular");
 let resultado = document.getElementById("resultado");
 let valorIMC = document.getElementById("valor-imc");
 let classificacao = document.getElementById("classificacao");
+let apagarValores = document.getElementById("apagar");
+let espaçoInput = document.querySelectorAll(".campo input");
 
 botaoCalcular.addEventListener('click', calcularIMC);
 
@@ -54,4 +56,13 @@ function calcularIMC() {
 
     resultado.className = `resultado ${classe}`;
     resultado.classList.remove("oculto");
+
 }
+
+apagarValores.addEventListener('click', () =>{
+    peso.value = "";
+    altura.value = "";
+    resultado.classList.add("oculto");
+});
+
+

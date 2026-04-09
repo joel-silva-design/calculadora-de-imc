@@ -17,7 +17,7 @@
 }
 
 .campo input{
-    width: 100%;
+    width: 25%;
     padding: 0.5rem;
     border: 1px solid #ddd;
     border-radius: 4px;
@@ -36,3 +36,29 @@
 .resultado.obesidade{ background-color: #f8d7da; color: #721c24;}
 
 .oculto{ display: none;}
+
+input:focus{
+    border: 2px solid rgb(19, 66, 197);
+    outline: 0;
+    transition: all 0.2s ease;
+}
+
+#botoes{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    height: 25px;
+}
+
+#calcular{
+    border-radius: 10px;
+    background-color: #27ae60;
+    color: #FFFFFF;
+}
+
+#apagar{
+    border-radius: 10px;
+    background-color: #c0392b;
+    color: #FFFFFF;
+/* cor pra quando não tiver nada digitado: #fadbd8 */
+}
